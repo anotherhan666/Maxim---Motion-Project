@@ -1,0 +1,22 @@
+MAXIM OTW  |  EffectCraft
+1080 × 1920  •  90 fps  •  14,4 detik  •  1.296 frame
+
+1. Ekstrak seluruh ZIP. Pertahankan folder Media di sebelah Maxim-OTW.ecproj.
+2. Jika Inter Bold belum terpasang, buka Fonts/Inter_700Bold.ttf di Font Book, pasang font, lalu buka kembali EffectCraft.
+3. Di EffectCraft desktop pilih File > Open Project atau tekan Command + O di Mac. Buka Maxim-OTW.ecproj.
+4. Untuk menyimpan versi baru, gunakan Save As di folder yang sama.
+
+Di timeline ada 33 layer. Nama 10 layer teks mengikuti tulisan yang bisa diganti. Buka Transform untuk mengubah posisi, ukuran, dan rotasi. Aset motor dan huruf logo menggunakan PNG transparan dengan keyframe. Logo SVG tersedia di Artwork. Deep.wav berisi campuran musik dan efek suara.
+
+0,00–3,94   Pembuka dan logo
+3,94–6,04   Ponsel dan judul
+6,04–8,98   Peta dan gulir tujuan
+8,98–9,38   Pesan sekarang
+9,38–11,04  Motor, roda, jaket dan helm
+11,04–14,40 Pin dan logo penutup
+
+Background.mp4 memuat animasi latar, ponsel, peta, nama lokasi, bentuk tombol, dan kota. Bagian itu sudah dirender bersama. Untuk mengganti latar, gunakan Replace Footage pada Background.mp4. Jika ada media hilang, arahkan Replace Footage ke file dengan nama yang sama di Media. Maxim-OTW-90fps.mp4 adalah video asli untuk pembanding.
+
+Peta © OpenStreetMap contributors
+https://www.openstreetmap.org/copyright
+Diuji dengan EffectCraft CLI 0.27.0 pada Linux. Tampilan teks bisa sedikit berbeda di perangkat lain.
